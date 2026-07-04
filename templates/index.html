@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Password Strength Classifier</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+
+    <header>
+
+        <h1>🔐 AI Password Strength Classifier</h1>
+
+        <p class="subtitle">
+            AI-Powered Password Security Analyzer
+        </p>
+
+    </header>
+
+    <!-- Password Input -->
+
+    <section class="card">
+
+        <h2>Password Analysis</h2>
+
+        <div class="password-box">
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Enter your password">
+
+            <button id="togglePassword">
+
+                👁 Show
+
+            </button>
+
+        </div>
+
+        <button class="analyze-btn">
+
+            Analyze Password
+
+        </button>
+
+    </section>
+
+    <!-- Result -->
+
+    <section class="card">
+
+        <h2>Analysis Result</h2>
+
+        <div class="result-grid">
+
+            <div class="result-item">
+
+                <h3>Strength</h3>
+
+                <p id="strengthText">
+
+                    Waiting...
+
+                </p>
+
+            </div>
+
+            <div class="result-item">
+
+                <h3>Score</h3>
+
+                <p id="score">
+
+                    0 / 100
+
+                </p>
+
+            </div>
+
+            <div class="result-item">
+
+                <h3>Entropy</h3>
+
+                <p id="entropy">
+
+                    0 Bits
+
+                </p>
+
+            </div>
+
+            <div class="result-item">
+
+                <h3>Crack Time</h3>
+
+                <p id="crackTime">
+
+                    Unknown
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="strength-bar">
+
+            <div class="strength-fill"></div>
+
+        </div>
+
+    </section>
+
+    <!-- AI Password -->
+
+    <section class="card">
+
+        <h2>🤖 AI Password Suggestion</h2>
+
+        <p id="generatedPassword">
+
+            Click Analyze Password
+
+        </p>
+
+        <button id="copyPassword">
+
+            📋 Copy Password
+
+        </button>
+
+    </section>
+
+    <!-- Dashboard -->
+
+    <section class="card">
+
+        <h2>📊 Security Dashboard</h2>
+
+        <div class="dashboard">
+
+            <div class="stat-card">
+
+                <h3>Weak</h3>
+
+                <h1 id="weakCount">
+
+                    0
+
+                </h1>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h3>Medium</h3>
+
+                <h1 id="mediumCount">
+
+                    0
+
+                </h1>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h3>Strong</h3>
+
+                <h1 id="strongCount">
+
+                    0
+
+                </h1>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Chart -->
+
+    <section class="card">
+
+        <h2>Password Distribution</h2>
+
+        <canvas id="chart"></canvas>
+
+    </section>
+
+    <!-- Recommendations -->
+
+    <section class="card">
+
+        <h2>🛡 AI Security Recommendations</h2>
+
+        <ul id="recommendations">
+
+            <li>✔ Use at least 12 characters</li>
+
+            <li>✔ Include uppercase letters</li>
+
+            <li>✔ Include lowercase letters</li>
+
+            <li>✔ Include numbers</li>
+
+            <li>✔ Include symbols</li>
+
+            <li>✔ Enable Multi-Factor Authentication</li>
+
+            <li>✔ Never reuse passwords</li>
+
+        </ul>
+
+    </section>
+
+    <!-- Navigation -->
+
+    <section class="buttons">
+
+        <a href="/history">
+
+            <button class="analyze-btn">
+
+                📜 View History
+
+            </button>
+
+        </a>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+
+            © 2026 AI Password Strength Classifier
+
+        </p>
+
+        <p>
+
+            Python • Flask • Machine Learning • Cybersecurity
+
+        </p>
+
+    </footer>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+
+</html>
